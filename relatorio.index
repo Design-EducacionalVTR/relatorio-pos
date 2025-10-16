@@ -1,0 +1,2711 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Mapeamento de Cursos por Área</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; margin: 20px; }
+  h1, h2 { color: #333; }
+  table { border-collapse: collapse; width: 100%; margin: 20px 0; font-size: 14px; }
+  th, td { padding: 12px; text-align: left; border: 1px solid #ddd; }
+  th { background-color: #f2f2f2; font-weight: bold; position: sticky; top: 0; z-index: 1; }
+  tr:nth-child(even) { background-color: #f9f9f9; }
+  tr:hover { background-color: #f1f1f1; }
+  .area-column { text-align: center; font-weight: bold; }
+  .report-section { margin-top: 40px; border-top: 2px solid #ccc; padding-top: 20px; font-family: 'Courier New', Courier, monospace; background-color: #f5f5f5; padding: 15px; border-radius: 5px; }
+  .report-item { margin-bottom: 20px; }
+  .report-title { font-weight: bold; color: #d9534f; }
+  .report-details { margin-left: 20px; }
+</style>
+</head>
+<body>
+
+<h1>Relatório de Mapeamento de Cursos por Área</h1>
+<p>Esta tabela agrupa cursos com títulos similares ou idênticos, marcando com um "X" todas as áreas em que eles aparecem. A última coluna detalha as variações de nome encontradas para sua auditoria.</p>
+<table border="1" class="dataframe table table-striped table-hover">
+  <thead>
+    <tr style="text-align: left;">
+      <th>Curso (Título Principal do Grupo)</th>
+      <th class="area-column">EDUCAÇÃO</th>
+      <th class="area-column">GESTÃO E NEGÓCIOS</th>
+      <th class="area-column">CIÊNCIAS SOCIAIS</th>
+      <th class="area-column">SAÚDE E BEM-ESTAR</th>
+      <th class="area-column">JURÍDICA</th>
+      <th class="area-column">PSICOLOGIA</th>
+      <th class="area-column">ENGENHARIAS E ARQ</th>
+      <th class="area-column">CIÊNCIA E TECNOLOGIA</th>
+      <th class="area-column">AGRIC E SUSTENT.</th>
+      <th>Variações de Título / Observações</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td> Atendimento Psicológico Domiciliar (Home Care)</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td> Psicofarmacoterapia e Saúde Mental</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>A BNCC E OS ITINERÁRIOS FORMATIVOS</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>ABA - Análise do Comportamento Aplicada a Educação Inclusiva</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>APRENDIZAGEM CRIATIVA E PENSAMENTO COMPUTACIONAL</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Acessibilidade Digital na Educação (WCAG, DUA)</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Accountability, Governabilidade e Governança Pública</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Administracao Hospitalar e Gestao de Pessoas</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Administracao Hospitalar, Legislacao e Auditoria</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Administracao de Clinicas, Laboratorios e Farmacias</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Administracao em Saude Publica</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Administração Pública e Gerência de Cidades</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Agronegócio 4.0: Dados e Tecnologia</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Agricultura de Precisão</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Alfabetização: consciência fonológica e fluência inicial</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Analises Clinicas e Diagnostico Laboratorial</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Analises Clinicas e Toxicologicas</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>ANDRAGOGIA E EDUCAÇÃO DIGITAL</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Ansiedade, Pânico e Estresse Pós-traumático: a Psicanálise e a Clínica dos Transtornos Ansiosos</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Antissocial, Borderline e Toc: a Psicanálise e a Clínica dos Transtornos de Personalidade</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Aprendizagem Gamificada: Dados e Missões Digitais</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Aromaterapia Clinica</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Aspectos Clinicos e Fisiopatologicos da Dor</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Assessoria Executiva e Secretariado</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Assistencia Social e Saude Publica</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Atencao Ao Paciente Critico Urgencia, Emergencia e Terapia Intensiva</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Atividade Fisica, Saude e Envelhecimento Humano</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Avaliação Educacional e Análise de Dados: Formação para Gestores (Data Literacy)</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Avaliação Formativa em Línguas e Portfólios</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Avaliação Formativa na EI e Relatórios Descritivos</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Avaliação Online e Analíticas de Aprendizagem</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Avicultura de Corte e Postura: Gestão e Sanidade</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Bem-Estar Animal e Produção Sustentável</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Bioinformatica Aplicada a Saude</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Biologia e Projetos de Ciências da Vida</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Biomecanica e Cinesiologia Aplicada Ao Movimento Humano</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Captacao, Doacao e Transplante de Orgaos e Tecidos</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Certificações Ambientais e Agro (Orgânicos, CAR/CRA, FSC/PEFC)</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Cidades Sustentáveis e Mobilidade Urbana</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Cinesiologia e Biomecanica na Reabilitacao Fisica</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Cinesiologia, Biomecanica e Treinamento Fisico</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Clima Escolar, Disciplina Positiva e Mediação de Conflitos</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Clinica Medica de Pequenos Animais</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Comunicação Alternativa e Aumentativa (CAA) na Escola</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Comunicação Eleitoral e Marketing Político</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Comunicação Pública</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Comunicação e Produção de Moda (Fashion Design)</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Comunidades Virtuais de Aprendizagem e Tutoria Ativa</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Content Ops: Planejamento Editorial, Ferramentas e Automação</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Coordenação Pedagógica: Monitoramento e Avaliação por Evidências</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Copywriting Avançado &amp; UX Writing para Conteúdo Digital</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Curadoria Digital</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td>Curadoria Digital (Programação de Mostras)</td>
+    </tr>
+    <tr>
+      <td>Currículo Digital e Objetos Interativos com Inteligência Artificial</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>DESIGN EDUCACIONAL</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>DOCÊNCIA PARA A EDUCAÇÃO PROFISSIONAL, TÉCNICA E TECNOLÓGICA</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Deficiência Física: recursos, acessibilidade e participação</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Deficiência Intelectual: currículo funcional e acessos</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Desenho Instrucional para EAD com Microlearning</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Design Gráfico e Multimídia</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Design Universal de Aprendizagem aplicado a Docência para Altas Habilidades e Superdotação</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Design de Trilhas e Itinerários em Ambientes Virtuais de Aprendizagem</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Design de Universidades Corporativas e Trilhas de Upskilling</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Didática Avançada e Roteiros de Aula</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Diplomacia, Políticas Públicas e Cooperação Internacional</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Direção de Arte para Audiovisual</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Direitos Humanos e Enfrentamento à Violência (Gênero e Inclusão)</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td>Direitos Humanos e Enfrentamento à Violência: Perspectivas de Gênero e Inclusão</td>
+    </tr>
+    <tr>
+      <td>Direitos Humanos e Movimentos Sociais</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Diversidade Humana e Inclusão</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Documentação Pedagógica e Compliance Educacional</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Documentação Pedagógica na EI e Campos de Experiência</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>EDUCAÇÃO ESPECIAL COM FOCO NA TECNOLOGIA ASSISTIVA E COMUNICAÇÃO ALTERNATIVA E AMPLIADA - CAA</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>EDUCAÇÃO ESPECIAL COM ÊNFASE EM COMUNICAÇÃO ALTERNATIVA</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>EDUCAÇÃO ESPECIAL COM ÊNFASE EM DEFICIÊNCIA FÍSICA E MOTORA - MOBILIDADE E ACESSIBILIDADE</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>EDUCAÇÃO FINANCEIRA NAS ESCOLAS</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>EDUCAÇÃO PARA A SUSTENTABILIDADE E ESG</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>EDUCOMUNICAÇÃO E TECNOLOGIA</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>ESPECIALIZAÇÃO EM METODOLOGIAS ATIVAS COMO PRÁTICAS INOVADORAS NA EDUCAÇÃO</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>ESPECIALIZAÇÃO EM SAÚDE MENTAL E TERAPIAS COGNITIVAS</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>ESPECIALIZAÇÃO EM SEXOLOGIA E SEXUALIDADE HUMANA</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>ESG e Sustentabilidade Corporativa</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Economia Circular e Gestão de Resíduos Sólidos</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Economia Criativa: Produção Cultural, Arte e entretenimemento</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Edição e Pós-Produção de Vídeo</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educacao Continuada e Permanente em Saude</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educacao Fisica e Psicomotricidade</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educacao Fisica e Saude Coletiva</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educacao na Saude</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação Aberta e Recursos Educacionais Abertos (REA)</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação Antirracista: currículo e prática</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação Científica Criativa: Práticas Pedagógicas no Ensino das Ciências Naturais</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação Climática e Comunicação Socioambiental</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação Com Ênfase Em Inteligência Artificial</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação Criativa de Artes na Escola: Avaliação Formativa</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação Criativa e o Ensino de Experiêntos em Física</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação Financeira por Projetos Interdisciplinares</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação Física Escolar por Competências e Projetos</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação Inclusiva: braille, tecnologias e letramento</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação Matemática criativa: Metodologias Ativas na Resolução de Problemas e Modelagem</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação Midiática, Cidadania Digital e Segurança Online</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação Profissional e Itinerários Técnicos</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação para Cidadania Global</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação para Direitos Humanos e Cidadania</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação para Sustentabilidade e Projetos Ambientais</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação de Jovens e Adultos (EJA) por Projetos</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação do Campo: pedagogias e multisseriação</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação e Mídias Regionais (rádio escolar, jornal)</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Educação e Sociedade: Parcerias e Projetos de Impacto</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Emergencias Respiratorias</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Energias Renováveis e Transição Energética (ênfase socioambiental)</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Energias Renováveis no Campo (Bioenergia, Solar e Eólica)</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem Avançada em Cuidados Intensivos</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem Clinica</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem Dermatologica com Enfase em Feridas</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem Ginecologica</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem Obstetrica</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem com Foco em Oncologia</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem em Assistencia Materno-infantil</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem em Centro Cirurgico e Central de Materiais</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem em Emergencia e Cuidados Criticos</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem em Home Care</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem em Oncologia</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem em Pediatria</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem em Saude Coletiva</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem em Saude Mental e Psiquiatrica</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem em Saude da Familia</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem em Saude da Mulher</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem em Terapia Intensiva, Emergencia e Trauma</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem na Saude Mental e Comunitaria</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enfermagem na Saude da Crianca e do Adolescente</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Enogastronomia e Coquetelaria</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Ensino Híbrido de Alta Performance: Repertórios para sala de aula invertida</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Ensino de Ciências com Investigação e Laboratórios Virtuais</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Ensino de História e Cultura Afro-Brasileira e Indígena (perspectiva decolonial)</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Epidemiologia e Vigilancia em Saude</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Espanhol com Cultura Hispânica aplicada ao currículo</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Especialização em Cyber-Physical Security: Cibersegurança, Automação e Defesa de Sistemas OT/SCADA</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Especialização em Defesa Cibernética, SOC e Resposta a Incidentes</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Especialização em Design de Interação, User Experience (UX/UI) para Novas Mídias Imersivas (XR)</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Especialização em Green Tech: IoT e IA Aplicadas à Eficiência Energética e Clima</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Especialização em Internet das Coisas (IoT), Sistemas Ciberfísicos (CPS), Robótica Industrial e SIstemas Embarcados</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Especialização em Liderança e Desenvolvimento de Equipes de Alta Performance em TI</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Especialização em Nanotecnologia e Inovação Aplicada</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Especialização em Resiliência Cibernética, Continuidade de Negócios e Disaster Recovery</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Especialização em Segurança de Redes, Infraestrutura e Sistemas Críticos</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Especialização em UX Metrics, Data Analytics e Personalização com IA</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Especialização em UX Research, Usabilidade e Validação de Software</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Estratégia de Conteúdo e Storytelling para Marcas</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Exames Oftalmologicos</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Execterapia Intensivavo Smart Health Inovacao em Saude</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Execterapia Intensivavo em Gestao de Saude</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>FORMAÇÃO DE EDUCADORES PARA O ENSINO DE STEAM - SCIENCE, TECHNOLOGY, ENGINEERING, ARTS, MATHEMATIC</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Farmacia Clinica e Atencao Farmaceterapia Intensivaca</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Farmacia Clinica em Unidade de Terapia Intensiva</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Farmacia Como Negocio Digital</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Farmacia Estetica</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Farmacia Homeopatica</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Farmacia Oncologica</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Farmacologia Clinica</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td>Farmacologia Clinica Aplicada</td>
+    </tr>
+    <tr>
+      <td>Farmacologia Hospitalar</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Farmacologia e Interacoes Medicamentosas</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Ferramentas Google/Microsoft for Education com Alta Performance</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fisiologia e Prescricao do Exercicio Clinico</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fisiologia do Exercicio e Nutricao Esportiva</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fisiologia, Cinesiologia e Biomecanica Aplicadas Ao Exercicio</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fisioterapia Hospitalar</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fisioterapia Oncologica</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fisioterapia Traumato-ortopedica com Enfase em Terapias Manuais e Posturais</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fisioterapia Traumato-ortopedica e Desportiva</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fisioterapia do Esporte</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fisioterapia do Trabalho e Ergonomia</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fisioterapia em Gerontologia</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td>Fisioterapia em Gerontologia e Geriatria</td>
+    </tr>
+    <tr>
+      <td>Fisioterapia em Neurologia</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fisioterapia em Reabilitação Funcional</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fisioterapia em Terapia Intensiva Neonatal e Pediatrica</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fisioterapia em Terapia Intensiva no Adulto Teoria e Pratica</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fisioterapia na Saude da Mulher</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fisioterapia no Esporte e no Exercicio</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fitossanidade e Manejo Integrado de Pragas (MIP)</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fitoterapicos e Suplementacao Nutricional Aplicada Ao Esporte</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fonoaudiologia Hospitalar</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fonoaudiologia no Transtorno do Espectro Aterapia Intensivasta</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Food Design e Inovação em Produtos Alimentícios</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Formação Continuada em Serviço (coaching instrucional)</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Fotografia e Iluminação para Audiovisual</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>GESTÃO E DOCÊNCIA PARA EDUCAÇÃO 5.0</td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>GESTÃO DE PESSOAS E PSICOLOGIA ORGANIZACIONAL</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>GESTÃO EM SAÚDE MENTAL E ATENÇÃO PSICOSSOCIAL</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column">X</td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td class="area-column"></td>
+      <td></td>
+    </tr>
+    ...
+  </tbody>
+</table>
+
+<div class="report-section">
+  <h2>Ata de Cursos com Múltiplas Ocorrências</h2>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Content Ops: Planejamento Editorial, Ferramentas e Automação</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es).</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Content Ops: Planejamento Editorial, Ferramentas e Automação' (encontrado em: CIÊNCIAS SOCIAIS)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Curadoria Digital</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Curadoria Digital' (encontrado em: CIÊNCIAS SOCIAIS)</li>
+        <li>'Curadoria Digital (Programação de Mostras)' (encontrado em: CIÊNCIAS SOCIAIS)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Direitos Humanos e Enfrentamento à Violência (Gênero e Inclusão)</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Direitos Humanos e Enfrentamento à Violência (Gênero e Inclusão)' (encontrado em: CIÊNCIAS SOCIAIS)</li>
+        <li>'Direitos Humanos e Enfrentamento à Violência: Perspectivas de Gênero e Inclusão' (encontrado em: CIÊNCIAS SOCIAIS)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: ESG e Sustentabilidade Corporativa</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es).</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'ESG e Sustentabilidade Corporativa' (encontrado em: CIÊNCIAS SOCIAIS, AGRIC E SUSTENT.)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Farmacologia Clinica</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Farmacologia Clinica' (encontrado em: SAÚDE E BEM-ESTAR)</li>
+        <li>'Farmacologia Clinica Aplicada' (encontrado em: SAÚDE E BEM-ESTAR)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Fisioterapia em Gerontologia</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Fisioterapia em Gerontologia' (encontrado em: SAÚDE E BEM-ESTAR)</li>
+        <li>'Fisioterapia em Gerontologia e Geriatria' (encontrado em: SAÚDE E BEM-ESTAR)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Gestao em Saude</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Gestao em Saude' (encontrado em: SAÚDE E BEM-ESTAR)</li>
+        <li>'Execterapia Intensivavo em Gestao de Saude' (encontrado em: SAÚDE E BEM-ESTAR)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Microbiologia Clinica, Ambiental e Alimentos</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Microbiologia Clinica, Ambiental e Alimentos' (encontrado em: SAÚDE E BEM-ESTAR)</li>
+        <li>'Microbiologia Clinica, Ambiental e Alimentos - Pratica Presencial' (encontrado em: SAÚDE E BEM-ESTAR)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: NEUROCIÊNCIA E APRENDIZAGEM</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'NEUROCIÊNCIA E APRENDIZAGEM' (encontrado em: PSICOLOGIA)</li>
+        <li>'NEUROAPRENDIZAGEM E PRÁTICAS PEDAGÓGICAS' (encontrado em: EDUCAÇÃO)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: NEUROCIÊNCIA NA EDUCAÇÃO</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'NEUROCIÊNCIA NA EDUCAÇÃO' (encontrado em: PSICOLOGIA)</li>
+        <li>'NEUROCIÊNCIA NA EDUCAÇÃO INFANTIL' (encontrado em: PSICOLOGIA)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Nutricao Clinica Ambulatorial</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Nutricao Clinica Ambulatorial' (encontrado em: SAÚDE E BEM-ESTAR)</li>
+        <li>'Nutricao Clinica Ambulatorial e Hospitalar' (encontrado em: SAÚDE E BEM-ESTAR)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Nutricao em Oncologia</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Nutricao em Oncologia' (encontrado em: SAÚDE E BEM-ESTAR)</li>
+        <li>'Oncologia e Hematologia' (encontrado em: SAÚDE E BEM-ESTAR)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Performance Esportiva e Prevenção de Lesões</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Performance Esportiva e Prevenção de Lesões' (encontrado em: CIÊNCIAS SOCIAIS)</li>
+        <li>'Performance Esportiva, Prevencao e Reabilitacao de Lesoes' (encontrado em: SAÚDE E BEM-ESTAR)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Pós-Graduação EAD Análise do Comportamento Aplicada ao Autismo - ABA</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Pós-Graduação EAD Análise do Comportamento Aplicada ao Autismo - ABA' (encontrado em: PSICOLOGIA)</li>
+        <li>'TERAPIA COGNITIVO-COMPORTAMENTAL E TERAPIAS CONTEXTUAIS PARA INTERVENÇÃO NO TEA' (encontrado em: PSICOLOGIA)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Psicologia Forense e Jurídica</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Psicologia Forense e Jurídica' (encontrado em: PSICOLOGIA)</li>
+        <li>'Pós-Graduação EAD Investigação Criminal e Psicologia Forense' (encontrado em: PSICOLOGIA)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Psicomotricidade</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 3 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Psicomotricidade' (encontrado em: PSICOLOGIA)</li>
+        <li>'PSICOMOTRICIDADE E LUDICIDADE NA EDUCAÇÃO INFANTIL' (encontrado em: PSICOLOGIA)</li>
+        <li>'Pós-graduação em Neurociência Aplicada à Psicomotricidade' (encontrado em: PSICOLOGIA)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Robótica Educacional e Pensamento Computacional</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Robótica Educacional e Pensamento Computacional' (encontrado em: EDUCAÇÃO)</li>
+        <li>'Pós-Graduação em Robótica Educacional e Cultura Maker' (encontrado em: CIÊNCIA E TECNOLOGIA)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: SAÚDE MENTAL E DESENVOLVIMENTO HUMANO</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'SAÚDE MENTAL E DESENVOLVIMENTO HUMANO' (encontrado em: PSICOLOGIA)</li>
+        <li>'Psicomotricidade e Desenvolvimento Humano' (encontrado em: PSICOLOGIA)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Saude e Seguranca do Trabalho</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Saude e Seguranca do Trabalho' (encontrado em: SAÚDE E BEM-ESTAR)</li>
+        <li>'Saude e Seguranca do Trabalhador' (encontrado em: SAÚDE E BEM-ESTAR)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Serviço Social e Saúde Mental</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es) com variações no título.</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Serviço Social e Saúde Mental' (encontrado em: CIÊNCIAS SOCIAIS)</li>
+        <li>'SAÚDE MENTAL, PSICOPATOLOGIA E ATENÇÃO PSICOSSOCIAL' (encontrado em: PSICOLOGIA)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="report-item">
+    <p class="report-title">GRUPO: Social Ads &amp; Conteúdo para Performance (Meta/YouTube/LinkedIn)</p>
+    <div class="report-details">
+      <p>Este curso foi encontrado 2 vez(es).</p>
+      <p><strong>Títulos Exatos e Suas Áreas:</strong></p>
+      <ul>
+        <li>'Social Ads &amp; Conteúdo para Performance (Meta/YouTube/LinkedIn)' (encontrado em: CIÊNCIAS SOCIAIS)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
